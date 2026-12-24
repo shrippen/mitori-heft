@@ -1,7 +1,8 @@
-# Mitori-Heft — gedrucktes Prüfungsprogramm
+# Mitori-Heft
 
 Das gedruckte Prüfungsprogramm von Aikido Shinki Rengo, Daitoryu und Itto-den Shinki Toho, gesetzt
-mit LuaLaTeX. Eine Quelle der Daten liegt im Schwester-Repo `mitori-daten` (Submodul).
+mit LuaLaTeX. Es zeigt jedes Programm mit einem Grad je Seite und als Matrix.
+Die Daten kommen aus dem Schwester-Repo `mitori-daten` (Submodul).
 
 ## Aufbau
 
@@ -28,8 +29,10 @@ git submodule update --init
 ./heft/build.sh entwurf        # → heft/build/pruefungsprogramm-entwurf.pdf (mit Fragen-Markern)
 ```
 
-Voraussetzungen: LuaLaTeX (TeX Live), Noto Serif CJK, Python 3 mit PyYAML. Die Pakete stehen in
-`.github/workflows/checks.yml`.
+Voraussetzungen: LuaLaTeX und `latexmk` (TeX Live), die Schriften Cochineal und Noto Serif CJK,
+Python 3 mit PyYAML. Die Pakete stehen in `.github/workflows/checks.yml`.
+
+`MITORI_DATEN_DIR=/pfad/zu/mitori-daten` (absolut) baut mit einem anderen Datenstand als dem Submodul.
 
 ## Lizenz
 
